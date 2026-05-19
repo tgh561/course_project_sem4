@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Фильтр с результатами</title>
+  <style>
+    html {
+      background-color: #f2f2f2;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f2f2f2;
+      display: grid;
+      grid-template-columns: repeat(3, auto);
+      gap: 8px;
+      align-content: start;
+      padding-top: 100px;
+      margin: 0 auto;
+      min-height: auto;
+      width: 100%;
+      max-width: 600px;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+<button
+  style="
+    background: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 24px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #5f6368;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    white-space: nowrap;
+  "
+>
+  📄 Статьи
+</button>
+
+<button
+  style="
+    background: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 24px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #5f6368;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    white-space: nowrap;
+  "
+>
+  💻 Код
+</button>
+
+<button
+  style="
+    background: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 24px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #5f6368;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    white-space: nowrap;
+  "
+>
+  📁 Примеры
+</button>
+
+<p
+  style="
+    grid-column: 1 / -1;
+    background: #fff;
+    border-radius: 12px 12px 0 0;
+    margin: 16px 0 0 0;
+    padding: 15px 15px 10px 15px;
+    box-shadow: 0 2px 6px rgba(32, 33, 36, 0.18);
+    font-size: 13px;
+    color: #5f6368;
+    border-bottom: 1px solid #dfe1e5;
+    box-sizing: border-box;
+  "
+>
+  Найдено: 6
+</p>
+
+<p
+  style="
+    grid-column: 1 / -1;
+    background: #fff;
+    padding: 10px 15px;
+    box-shadow: 0 2px 6px rgba(32, 33, 36, 0.18);
+    border-bottom: 1px solid #e0e0e0;
+    box-sizing: border-box;
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+    color: #1a0dab;
+  "
+>
+  OSTIS платформа — Архитектура и SC-код
+</p>
+
+<p
+  style="
+    grid-column: 1 / -1;
+    background: #fff;
+    padding: 10px 15px;
+    box-shadow: 0 2px 6px rgba(32, 33, 36, 0.18);
+    border-bottom: 1px solid #e0e0e0;
+    box-sizing: border-box;
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+    color: #1a0dab;
+  "
+>
+  SCs язык — Описание синтаксиса
+</p>
+
+<p
+  style="
+    grid-column: 1 / -1;
+    background: #fff;
+    padding: 10px 15px;
+    box-shadow: 0 2px 6px rgba(32, 33, 36, 0.18);
+    border-bottom: 1px solid #e0e0e0;
+    box-sizing: border-box;
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+    color: #1a0dab;
+  "
+>
+  SCg редактор — Работа в KBE
+</p>
+
+<p
+  style="
+    grid-column: 1 / -1;
+    background: #fff;
+    padding: 10px 15px;
+    box-shadow: 0 2px 6px rgba(32, 33, 36, 0.18);
+    border-bottom: 1px solid #e0e0e0;
+    box-sizing: border-box;
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+    color: #1a0dab;
+  "
+>
+  Интерфейсы OSTIS — UI компоненты
+</p>
+
+<p
+  style="
+    grid-column: 1 / -1;
+    background: #fff;
+    padding: 10px 15px;
+    box-shadow: 0 2px 6px rgba(32, 33, 36, 0.18);
+    border-bottom: 1px solid #e0e0e0;
+    box-sizing: border-box;
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+    color: #1a0dab;
+  "
+>
+  SC-агенты — Логика обработки знаний
+</p>
+
+<p
+  style="
+    grid-column: 1 / -1;
+    background: #fff;
+    padding: 10px 15px;
+    box-shadow: 0 2px 6px rgba(32, 33, 36, 0.18);
+    border-radius: 0 0 12px 12px;
+    border-bottom: none;
+    box-sizing: border-box;
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+    color: #1a0dab;
+  "
+>
+  Пример поиска — Реализация фильтра
+</p>
+
+</body>
+</html>
